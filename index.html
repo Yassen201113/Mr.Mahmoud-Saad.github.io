@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستر محمود سعد - دروس رياضيات أونلاين</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="main-title">الحالة/محمود سعد</h1>
+            <p>أكاديمية الرياضيات التفاعلية - تعلم بسهولة ومرح</p>
+        </div>
+    </header>
+    
+    <div class="container" id="main-content">
+        <h2 style="text-align: center; color: var(--accent); margin-bottom: 20px;">اختر صفك الدراسى</h2>
+        
+        <div class="grade-levels">
+            <!-- الصف الابتدائي -->
+            <div class="grade-card" onclick="showSubGrades('primary')">
+                <h2>الصف الابتدائي</h2>
+                <div class="sub-grades" id="primary-sub-grades">
+                    <div class="sub-grade" onclick="showLessonOptions('primary-4')">الصف الرابع الابتدائي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('primary-5')">الصف الخامس الابتدائي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('primary-6')">الصف السادس الابتدائي</div>
+                </div>
+            </div>
+            
+            <!-- الصف الإعدادي -->
+            <div class="grade-card" onclick="showSubGrades('prep')">
+                <h2>الصف الإعدادي</h2>
+                <div class="sub-grades" id="prep-sub-grades">
+                    <div class="sub-grade" onclick="showLessonOptions('prep-1')">الصف الأول الإعدادي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('prep-2')">الصف الثاني الإعدادي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('prep-3')">الصف الثالث الإعدادي</div>
+                </div>
+            </div>
+            
+            <!-- الصف الثانوي -->
+            <div class="grade-card" onclick="showSubGrades('secondary')">
+                <h2>الصف الثانوي</h2>
+                <div class="sub-grades" id="secondary-sub-grades">
+                    <div class="sub-grade" onclick="showLessonOptions('secondary-1')">الصف الأول الثانوي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('secondary-2')">الصف الثاني الثانوي</div>
+                    <div class="sub-grade" onclick="showLessonOptions('secondary-3')">الصف الثالث الثانوي</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="lesson-options" class="lesson-options" style="display: none;">
+        <div class="option-card" onclick="showPreviousLesson()">
+            <i class="fas fa-book-open"></i>
+            <h3>ملخص الحصة الى فاتت</h3>
+            <p>راجع  الى فات </p>
+        </div>
+        
+        <div class="option-card" onclick="showNextLesson()">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <h3>الحصة القادمة</h3>
+            <p>استعد للحصة الى جاية و ذاكر كويس </p>
+        </div>
+        
+        <div class="option-card" onclick="showHomework()">
+            <i class="fas fa-tasks"></i>
+            <h3>الواجب</h3>
+            <p>قم بحل الواجب قبل ما وقتك يخلص </p>
+        </div>
+        
+        <a href="#" class="back-btn" onclick="backToGrades()"><i class="fas fa-arrow-left"></i> العودة</a>
+    </div>
+    
+    <div id="previous-lesson" class="content-section" style="display: none;">
+        <!-- سيتم ملؤه ديناميكياً -->
+    </div>
+    
+    <div id="next-lesson" class="content-section" style="display: none;">
+        <!-- سيتم ملؤه ديناميكياً -->
+    </div>
+    
+    <div id="homework" class="content-section" style="display: none;">
+        <!-- سيتم ملؤه ديناميكياً -->
+    </div>
+    
+    <footer>
+        <div class="container">
+            <h3>تواصل معنا</h3>
+            <p>لأي استفسارات أو مساعدة، كلمنا علطول </p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-user-tie"></i>
+                    <span>مستر محمود سعد: 01220922948</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-headset"></i>
+                    <span>الأسيستنت: 01024488428</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/curriculum.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
